@@ -37,7 +37,7 @@ Source = "https://github.com/obabawale/google-form-poster.git"
 dev = ["pytest>=8.0"]
 
 [project.scripts]
-post-to-google-form = "post_to_google_form.main:main"
+post-to-google-form = "post_to_google_form.cli:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/post_to_google_form"]
