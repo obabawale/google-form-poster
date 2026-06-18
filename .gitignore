@@ -1,9 +1,14 @@
-# env/
 env/
-
-# .env
 .env
-
-# data
 data/
 __pycache__/
+
+# build artifacts
+dist/
+*.egg-info/
+*.egg/
+build/
+
+# pytest
+.pytest_cache/
+.cache/
